@@ -1,18 +1,4 @@
-# Core frameworks
-scrapegraphai
-langchain
-langchain-community
-langchain-text-splitters
-langchain-core
-
-# LLM providers
-ollama
-
-# Utilities
-python-dotenv
-pandas
-beautifulsoup4
-lxml
-
-# Browser automation (for ScrapeGraphAI)
-playwright
+# Add project dependencies here
+# Example:
+# requests>=2.31.0
+# python-dotenv>=1.0.0
